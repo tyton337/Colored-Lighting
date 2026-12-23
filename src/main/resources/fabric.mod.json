@@ -8,6 +8,7 @@
 		"Tyton337"
 	],
 	"license": "MIT",
+	"icon": "assets/colored_lighting/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"client": [
