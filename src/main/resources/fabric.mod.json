@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "colored_lighting",
+	"version": "${version}",
+	"name": "Colored Lighting",
+	"description": "Colored Lighting is a library that gives blocks a colored glow and tints the surfaces they light.",
+	"authors": [
+		"Tyton337"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"com.tyton.colored_lighting.client.ColoredLightingClient"
+		]
+	},
+	"mixins": [
+		"colored_lighting.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
